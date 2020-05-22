@@ -27,8 +27,8 @@ You can inspect the remotes you will be using:
 ~/tfg: git remote -v
 official	https://github.com/tensorflow/graphics.git (fetch)
 official	https://github.com/tensorflow/graphics.git (push)
-origin	        https://github.com/ataiya/graphics.git (fetch)
-origin	        https://github.com/ataiya/graphics.git (push)
+origin	  https://github.com/ataiya/graphics.git (fetch)
+origin	  https://github.com/ataiya/graphics.git (push)
 ```
 
 ## Create a contribution branch
@@ -88,3 +88,32 @@ Make sure to choose a good name for your PR (pull request) and fill out a descri
 Also ensure you are creating a PR against `base repository: tensorflow/graphics` and `base: master`.
 
 ![createpr2](images/createpr2.png)
+
+Pressing "Create pull request" created [Pull Request #360](https://github.com/tensorflow/graphics/pull/360) in the official repo. The important bits to notice here is that the CLA check has passed, and that the `Github Actions / Build` continuous integration has started executing (this can take a few minutes).
+You can press on `Details` to see the progress of the Build action, and check how to replicate the execution of these tests locally by inspecting [//.github/workflows/build.yml](https://github.com/tensorflow/graphics/blob/master/.github/workflows/build.yml). Once these checks have completed successfully, the orange dot to the left will be changed to a green checkmark.
+
+**WARNING: we will not be notified about your pull request until all checks have passed.**
+
+![pr360](images/pr360.png)
+
+
+## Modifying your PR until it is approved
+
+Once the pull request is created, one of the official contributors will perform a code review of your  pull request, and *likely* require a few changes. To make any change, you can simply push to that branch, as **Github automatically syncs a pull request with the branch it originated from**; let us see this with an example:
+```
+~/tfg: echo "Another simple test change" >> another_simple_test_change.txt
+~/tfg: git add another_simple_test_change.txt
+~/tfg: git commit -m "A change that was required by a reviewer"
+~/tfg: git push
+```
+
+Note that the page of [Pull Request #360](https://github.com/tensorflow/graphics/pull/360) has now been updated with the changes you just made, and, as you updated your code, a new continuous integration test was launched by GitHub actions.
+
+![pr360_edit](images/pr360_edit.png)
+
+
+**WARNING:** do not modify the code in the PR branch after the branch has been approved, as this will result in you losing these changes.
+
+## Merging an accepted PR with the official master branch
+
+Once your PR is fully approved, the pull request is transferred to the Google side, where one of the Google software engineers will perform another round of code review, and apply any necessary fine-tuning changes. Your PR will be merged with the master without you having to take any further action, but it might take a few days for your changes to become visible. As a rule of thumb, smaller PRs are approved *significantly* faster. So try to breakdown your project into smaller, self-contained, and independent contributions.
