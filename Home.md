@@ -39,8 +39,6 @@ If you are planning to make multiple isolated contributions, it is a good idea t
 
 ~/tfg: git checkout -b contribution1
 Switched to a new branch 'contribution1'
-~/tfg: git fetch official
-~/tfg: git reset --hard official/master
 ~/tfg: git push -u origin contribution1
 Branch 'contribution1' set up to track remote branch 'contribution1' from 'origin'.
 ~/tfg: git branch
@@ -50,8 +48,7 @@ Branch 'contribution1' set up to track remote branch 'contribution1' from 'origi
 
 The published branch is now visible [https://github.com/ataiya/graphics/tree/contribution1](https://github.com/ataiya/graphics/tree/contribution1).
 
-- Note: The `fetch` and `reset` git commands ensure this branch's history is just a copy of the "official" repo.
-- Note: You could omit `git push -u` if you only wanted local branch, but we will need it to be public to be able to create a **pull request**.
+You could omit `git push -u` if you only wanted local branch, but we will need it to be public to be able to create a **pull request**.
 
 ## Keeping your branch up to date
 You will want to update your branch often with the (master branch of the) official repo to minimize the chance of conflicts, or at least make them easier/faster to resolve:
@@ -62,7 +59,15 @@ Already up to date.
 ```
 As we just forked the official repository, our branch is already up to date.
 
-## Make changes and publish them to your branch/fork
+## Setting your branch to be a pristine copy of the official repo
+**WARNING: this will erase any local changes**
+```
+~/tfg: git fetch official
+~/tfg: git reset --hard official master
+HEAD is now at 0593f0d [...]
+```
+
+## Make changes and publish them to your fork
 ```
 ~/tfg: echo "Simple test change" >> simple_test_change.txt
 ~/tfg: git add simple_test_change.txt
@@ -70,10 +75,12 @@ As we just forked the official repository, our branch is already up to date.
 ~/tfg: git push
 ```
 And now our simple "A simple test change" is visible on the public fork:
-[https://github.com/ataiya/graphics/commit/75422103e1c3ac5a8a460c23d19d18c7440c861e](https://github.com/ataiya/graphics/commit/75422103e1c3ac5a8a460c23d19d18c7440c861e)
+[https://github.com/ataiya/graphics/commit/cdb1eae62febf7850871aa5efd466165d03fcdf4](https://github.com/ataiya/graphics/commit/cdb1eae62febf7850871aa5efd466165d03fcdf4)
 
 ## Creating a pull request
-We can now visit the branches page of your fork 
+We can now visit the `branches` page of your fork 
 [https://github.com/ataiya/graphics/branches](https://github.com/ataiya/graphics/branches)
-and create a pull request against tensorflow_graphics as we show in the image below
+and create a pull request against tensorflow_graphics as we show in the image below:
+
+
 
