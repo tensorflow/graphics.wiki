@@ -6,7 +6,7 @@ Further information is also available [here](https://github.com/tensorflow/graph
 ## Sign the [Contributor License Agreement](https://cla.developers.google.com/clas).
 
 ## Fork the tensorflow_graphics repository on [GitHub](https://help.github.com/en/github/getting-started-with-github/fork-a-repo)
-![fork](https://raw.githubusercontent.com/wiki/tensorflow/graphics/images/fork.png)
+![fork](images/fork.png)
 
 ## Clone your fork locally
 ```
@@ -33,7 +33,7 @@ origin	        https://github.com/ataiya/graphics.git (push)
 
 ## Create a contribution branch
 
-If you are planning to make multiple isolated contributions, it is a good idea to use different branches, one per contributions you plan to perform. You can do so via [git commands](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging): 
+If you are planning to make multiple isolated contributions, it is a good idea to use different branches, one per contributions you plan to perform. You can do so via [git commands](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging):
 
 ```
 
@@ -78,9 +78,13 @@ And now our simple "A simple test change" is visible on the public fork:
 [https://github.com/ataiya/graphics/commit/cdb1eae62febf7850871aa5efd466165d03fcdf4](https://github.com/ataiya/graphics/commit/cdb1eae62febf7850871aa5efd466165d03fcdf4)
 
 ## Creating a pull request
-We can now visit the `branches` page of your fork 
+We can now visit the `branches` page of your fork
 [https://github.com/ataiya/graphics/branches](https://github.com/ataiya/graphics/branches)
-and create a pull request against tensorflow_graphics as we show in the image below:
+and press **New pull request**:
 
-![createpr](https://raw.githubusercontent.com/wiki/tensorflow/graphics/images/createpr.png)
+![createpr](images/createpr.png)
 
+Make sure to choose a good name for your PR (pull request) and fill out a description of your work.
+Also ensure you are creating a PR against `base repository: tensorflow/graphics` and `base: master`.
+
+![createpr2](images/createpr2.png)
