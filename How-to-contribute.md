@@ -1,10 +1,9 @@
-Submit feedback about this guide by replying to [this issue](https://github.com/tensorflow/graphics/issues/302).
-
-# Fork the tensorflow_graphics repository
+## Fork the tensorflow_graphics repository
 [GitHub Docs](https://help.github.com/en/github/getting-started-with-github/fork-a-repo)
+![fork](https://raw.githubusercontent.com/wiki/tensorflow/graphics/images/fork.png)
 
-# Setup upstream branch of your repo
+## Setup upstream branch of your repo
 
-# In which folder to contribute?
+## In which folder to contribute?
 
-# Creating a pull request (from your fork)
+## Creating a pull request (from your fork)
