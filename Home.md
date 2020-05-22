@@ -57,9 +57,7 @@ The published branch is now visible [https://github.com/ataiya/graphics/tree/con
 You will want to update your branch often with the (master branch of the) official repo to minimize the chance of conflicts, or at least make them easier/faster to resolve:
 ```
 ~/tfg: git pull official master
-From https://github.com/tensorflow/graphics
  * branch            master     -> FETCH_HEAD
- * [new branch]      master     -> official/master
 Already up to date.
 ```
 As we just forked the official repository, our branch is already up to date.
