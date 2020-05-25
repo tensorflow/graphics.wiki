@@ -4,7 +4,7 @@
 **WARNING:** work in progress – tracked by [#302](https://github.com/tensorflow/graphics/issues/302).
 ***
 
-If you have used GitHub to contribute to open source projects before, and you are familiar with TravisCI and/or GitHub Actions, you should be understand everything by just looking at our continuous integration configs [//.github/workflows/build.yml](https://github.com/tensorflow/graphics/blob/master/.github/workflows/build.yml).
+If you have used GitHub to contribute to open source projects before, and you are familiar with TravisCI and/or GitHub Actions, you might understand everything by looking at our continuous integration configs [//.github/workflows/build.yml](https://github.com/tensorflow/graphics/blob/master/.github/workflows/build.yml).
 
 
 ## Create a pull request
