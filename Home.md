@@ -8,7 +8,7 @@ If you have used GitHub to contribute to open source projects before, and you ar
 
 
 ## Create a pull request
-Quickly read the [how to create a pull request](pull_request.md) step-by-step guide.
+Quickly read the [how to create a pull request](https://github.com/tensorflow/graphics/wiki/pull_request) step-by-step guide.
 In what follows, we will assume you will have gone through these steps.
 
 ## Running from source
