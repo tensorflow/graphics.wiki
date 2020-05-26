@@ -6,6 +6,14 @@
 
 If you have used GitHub to contribute to open source projects before, and you are familiar with TravisCI and/or GitHub Actions, you might understand everything by looking at our continuous integration configs [//.github/workflows/build.yml](https://github.com/tensorflow/graphics/blob/master/.github/workflows/build.yml).
 
+## Copyright attribution
+
+Whenever you contribute to TensorFlow Graphics, make sure you use this default copyright attribution (first line of each source file, before the start of the license statement). We will add you to the list of official contributors once your pull request is accepted.
+
+```
+# Copyright 2020 The TensorFlow Authors
+```
+
 
 ## Create a pull request
 Quickly read the [how to create a pull request](https://github.com/tensorflow/graphics/wiki/pull_request) step-by-step guide.
